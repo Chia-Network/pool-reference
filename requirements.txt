@@ -4,5 +4,5 @@ setuptools>=78.1.1
 aiosqlite==0.20.0
 aiohttp==3.14.1
 pytest==9.0.3
-PyYAML==6.0.2
+PyYAML==6.0.4
 PyMySQL==1.1.1
